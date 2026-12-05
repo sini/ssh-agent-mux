@@ -8,13 +8,13 @@ categories = ["command-line-utilities", "network-programming"]
 exclude = [".*"]
 version = "0.2.0" # bumped by release.sh
 edition = "2021"
-rust-version = "1.83.0"
+rust-version = "1.88.0"
 
 [dependencies]
 clap-serde-derive = "0.2.1"
 flexi_logger = "0.31.7"
 # shortcut: git pin until ssh-agent-lib releases ssh-key 0.7 support (wiktor-k/ssh-agent-lib#118); switch back to a crates.io version then
-ssh-agent-lib = { git = "https://github.com/sini/ssh-agent-lib", rev = "33f31046bdbcbb36be0141cb2ee7a50fd510a16f" }
+ssh-agent-lib = { git = "https://github.com/sini/ssh-agent-lib", rev = "a5ac7481622a553b13e46e7d1510995cc2811d75" }
 toml = "0.9.8"
 
 [dependencies.shellexpand]
