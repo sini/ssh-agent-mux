@@ -13,7 +13,8 @@ rust-version = "1.83.0"
 [dependencies]
 clap-serde-derive = "0.2.1"
 flexi_logger = "0.31.7"
-ssh-agent-lib = "0.6.0"
+# shortcut: git pin until ssh-agent-lib releases ssh-key 0.7 support (wiktor-k/ssh-agent-lib#118); switch back to a crates.io version then
+ssh-agent-lib = { git = "https://github.com/sini/ssh-agent-lib", rev = "33f31046bdbcbb36be0141cb2ee7a50fd510a16f" }
 toml = "0.9.8"
 
 [dependencies.shellexpand]
