@@ -1617,7 +1617,7 @@ dependencies = [
 [[package]]
 name = "ssh-agent-lib"
 version = "0.6.0"
-source = "git+https://github.com/sini/ssh-agent-lib?rev=a5ac7481622a553b13e46e7d1510995cc2811d75#a5ac7481622a553b13e46e7d1510995cc2811d75"
+source = "git+https://github.com/sini/ssh-agent-lib?rev=378a61bddef0ddfef11443ca61b70da8f4b5a21b#378a61bddef0ddfef11443ca61b70da8f4b5a21b"
 dependencies = [
  "async-trait",
  "byteorder",
