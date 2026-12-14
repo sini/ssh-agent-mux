@@ -1059,7 +1059,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7d8fae84b431384b68627d0f9b3b1245fcf9f46f6c0e3dc902e9dce64edd1967"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1617,7 +1617,7 @@ dependencies = [
 [[package]]
 name = "ssh-agent-lib"
 version = "0.6.0"
-source = "git+https://github.com/sini/ssh-agent-lib?rev=683c8c6aad4f6e175a191a9068c5fe4b734a954a#683c8c6aad4f6e175a191a9068c5fe4b734a954a"
+source = "git+https://github.com/wiktor-k/ssh-agent-lib?rev=5553eaa37e4a801fddd5ad629a833326407066fd#5553eaa37e4a801fddd5ad629a833326407066fd"
 dependencies = [
  "async-trait",
  "byteorder",
@@ -1773,7 +1773,7 @@ dependencies = [
  "getrandom 0.3.2",
  "once_cell",
  "rustix 1.0.5",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
